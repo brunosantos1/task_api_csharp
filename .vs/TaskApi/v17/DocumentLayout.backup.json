@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\projetos_testes\\taskapi\\TaskApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6637E2AF-AAEA-4187-B135-0367F6EA6A7B}|TaskApi\\TaskApi.csproj|c:\\projetos_testes\\taskapi\\taskapi\\taskapi\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6637E2AF-AAEA-4187-B135-0367F6EA6A7B}|TaskApi\\TaskApi.csproj|solutionrelative:taskapi\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6637E2AF-AAEA-4187-B135-0367F6EA6A7B}|TaskApi\\TaskApi.csproj|c:\\projetos_testes\\taskapi\\taskapi\\taskapi\\models\\updatetaskstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6637E2AF-AAEA-4187-B135-0367F6EA6A7B}|TaskApi\\TaskApi.csproj|solutionrelative:taskapi\\models\\updatetaskstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6637E2AF-AAEA-4187-B135-0367F6EA6A7B}|TaskApi\\TaskApi.csproj|c:\\projetos_testes\\taskapi\\taskapi\\taskapi\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6637E2AF-AAEA-4187-B135-0367F6EA6A7B}|TaskApi\\TaskApi.csproj|solutionrelative:taskapi\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6637E2AF-AAEA-4187-B135-0367F6EA6A7B}|TaskApi\\TaskApi.csproj|c:\\projetos_testes\\taskapi\\taskapi\\taskapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6637E2AF-AAEA-4187-B135-0367F6EA6A7B}|TaskApi\\TaskApi.csproj|solutionrelative:taskapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6637E2AF-AAEA-4187-B135-0367F6EA6A7B}|TaskApi\\TaskApi.csproj|c:\\projetos_testes\\taskapi\\taskapi\\taskapi\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6637E2AF-AAEA-4187-B135-0367F6EA6A7B}|TaskApi\\TaskApi.csproj|solutionrelative:taskapi\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6637E2AF-AAEA-4187-B135-0367F6EA6A7B}|TaskApi\\TaskApi.csproj|c:\\projetos_testes\\taskapi\\taskapi\\taskapi\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6637E2AF-AAEA-4187-B135-0367F6EA6A7B}|TaskApi\\TaskApi.csproj|solutionrelative:taskapi\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6637E2AF-AAEA-4187-B135-0367F6EA6A7B}|TaskApi\\TaskApi.csproj|c:\\projetos_testes\\taskapi\\taskapi\\taskapi\\services\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6637E2AF-AAEA-4187-B135-0367F6EA6A7B}|TaskApi\\TaskApi.csproj|solutionrelative:taskapi\\services\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6637E2AF-AAEA-4187-B135-0367F6EA6A7B}|TaskApi\\TaskApi.csproj|c:\\projetos_testes\\taskapi\\taskapi\\taskapi\\repositories\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6637E2AF-AAEA-4187-B135-0367F6EA6A7B}|TaskApi\\TaskApi.csproj|solutionrelative:taskapi\\repositories\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6637E2AF-AAEA-4187-B135-0367F6EA6A7B}|TaskApi\\TaskApi.csproj|c:\\projetos_testes\\taskapi\\taskapi\\taskapi\\taskapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6637E2AF-AAEA-4187-B135-0367F6EA6A7B}|TaskApi\\TaskApi.csproj|solutionrelative:taskapi\\taskapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 348,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UpdateTaskStatusDto.cs",
+              "DocumentMoniker": "C:\\projetos_testes\\taskapi\\TaskApi\\TaskApi\\Models\\UpdateTaskStatusDto.cs",
+              "RelativeDocumentMoniker": "TaskApi\\Models\\UpdateTaskStatusDto.cs",
+              "ToolTip": "C:\\projetos_testes\\taskapi\\TaskApi\\TaskApi\\Models\\UpdateTaskStatusDto.cs",
+              "RelativeToolTip": "TaskApi\\Models\\UpdateTaskStatusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T23:01:08.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ITaskService.cs",
+              "DocumentMoniker": "C:\\projetos_testes\\taskapi\\TaskApi\\TaskApi\\Services\\ITaskService.cs",
+              "RelativeDocumentMoniker": "TaskApi\\Services\\ITaskService.cs",
+              "ToolTip": "C:\\projetos_testes\\taskapi\\TaskApi\\TaskApi\\Services\\ITaskService.cs",
+              "RelativeToolTip": "TaskApi\\Services\\ITaskService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T21:12:25.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\projetos_testes\\taskapi\\TaskApi\\TaskApi\\Program.cs",
+              "RelativeDocumentMoniker": "TaskApi\\Program.cs",
+              "ToolTip": "C:\\projetos_testes\\taskapi\\TaskApi\\TaskApi\\Program.cs",
+              "RelativeToolTip": "TaskApi\\Program.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T21:10:21.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ITaskRepository.cs",
+              "DocumentMoniker": "C:\\projetos_testes\\taskapi\\TaskApi\\TaskApi\\Repositories\\ITaskRepository.cs",
+              "RelativeDocumentMoniker": "TaskApi\\Repositories\\ITaskRepository.cs",
+              "ToolTip": "C:\\projetos_testes\\taskapi\\TaskApi\\TaskApi\\Repositories\\ITaskRepository.cs",
+              "RelativeToolTip": "TaskApi\\Repositories\\ITaskRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T21:08:01.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TaskController.cs",
+              "DocumentMoniker": "C:\\projetos_testes\\taskapi\\TaskApi\\TaskApi\\Controllers\\TaskController.cs",
+              "RelativeDocumentMoniker": "TaskApi\\Controllers\\TaskController.cs",
+              "ToolTip": "C:\\projetos_testes\\taskapi\\TaskApi\\TaskApi\\Controllers\\TaskController.cs",
+              "RelativeToolTip": "TaskApi\\Controllers\\TaskController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T20:28:35.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TaskRepository.cs",
+              "DocumentMoniker": "C:\\projetos_testes\\taskapi\\TaskApi\\TaskApi\\Repositories\\TaskRepository.cs",
+              "RelativeDocumentMoniker": "TaskApi\\Repositories\\TaskRepository.cs",
+              "ToolTip": "C:\\projetos_testes\\taskapi\\TaskApi\\TaskApi\\Repositories\\TaskRepository.cs",
+              "RelativeToolTip": "TaskApi\\Repositories\\TaskRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T20:28:21.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TaskService.cs",
+              "DocumentMoniker": "C:\\projetos_testes\\taskapi\\TaskApi\\TaskApi\\Services\\TaskService.cs",
+              "RelativeDocumentMoniker": "TaskApi\\Services\\TaskService.cs",
+              "ToolTip": "C:\\projetos_testes\\taskapi\\TaskApi\\TaskApi\\Services\\TaskService.cs",
+              "RelativeToolTip": "TaskApi\\Services\\TaskService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T20:27:38.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TaskApi",
+              "DocumentMoniker": "C:\\projetos_testes\\taskapi\\TaskApi\\TaskApi\\TaskApi.csproj",
+              "RelativeDocumentMoniker": "TaskApi\\TaskApi.csproj",
+              "ToolTip": "C:\\projetos_testes\\taskapi\\TaskApi\\TaskApi\\TaskApi.csproj",
+              "RelativeToolTip": "TaskApi\\TaskApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-26T20:26:44.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Task.cs",
+              "DocumentMoniker": "C:\\projetos_testes\\taskapi\\TaskApi\\TaskApi\\Models\\Task.cs",
+              "RelativeDocumentMoniker": "TaskApi\\Models\\Task.cs",
+              "ToolTip": "C:\\projetos_testes\\taskapi\\TaskApi\\TaskApi\\Models\\Task.cs",
+              "RelativeToolTip": "TaskApi\\Models\\Task.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T20:24:32.153Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
